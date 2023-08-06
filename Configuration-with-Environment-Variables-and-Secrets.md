@@ -34,6 +34,14 @@ task_definition:
         limits:
           cpu: 1
           memory: 2048
-      env: []
-      secrets: []
+      env:
+        - name: "testenv"
+          value: "testenv"
+        - name: "testenv_notactive"
+          value: "testenv_notactive"
+          active: false
+      secrets:
+        - name: "testsecret"
+          arn: "arnfromsecretmanagerwith5digitsattheend"
+          field: "fieldofthesecrettouse"
 ```
