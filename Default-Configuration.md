@@ -79,5 +79,3 @@ Let's break down the provided YAML file, field by field:
         - **port_forward**: Describes which ports on the host should be forwarded to which ports on the container.
         - **env**: List of environment variables for the container. Currently empty.
         - **secrets**: List of secrets to be made available to the container. Currently empty.
-
-The YAML file seems to be a configuration for deploying an application, likely in a container orchestration system like Kubernetes or Amazon ECS. It defines roles, execution roles, and a task definition with container specifications.
