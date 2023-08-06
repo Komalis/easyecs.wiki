@@ -34,7 +34,7 @@ task_definition:
         limits:
           cpu: 1
           memory: 2048
-      volumes:
+      efs_volumes:
         - name: "xxxx"
           id: "id-efsidxxxx"
           mount_point: "/mnt/efs"
