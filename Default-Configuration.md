@@ -27,16 +27,16 @@ task_definition:
   containers:
     - name: helloworld
       image: docker.io/library/debian
+      user: root
       tty: true
-      command: "sleep infinity"
+      command: "/bin/bash"
       resources:
         limits:
           cpu: 1
           memory: 2048
-      synchronize:
-        root: "."
-        exclude:
-          - ".git"
+      volumes:
+        - "./easyecs:/root/easyecs"
+        - "./ecs.yml:/root/ecs.yml"
       port_forward:
         - "8000:8000"
       env: []
@@ -73,9 +73,7 @@ Let's break down the provided YAML file, field by field:
         - **command**: The command to run inside the container. Here, it simply sleeps indefinitely.
         - **resources**:
             - **limits**: Contains CPU and memory limits for this specific container.
-        - **synchronize**:
-            - **root**: The root directory for synchronization.
-            - **exclude**: Directories or files to exclude from synchronization. In this case, `.git` directory is excluded.
+        - **volumes**: A list of volumes to synchronize from host to the container.
         - **port_forward**: Describes which ports on the host should be forwarded to which ports on the container.
         - **env**: List of environment variables for the container. Currently empty.
         - **secrets**: List of secrets to be made available to the container. Currently empty.
