@@ -1,3 +1,4 @@
+```
 metadata:
   appname: "helloworld"
 role:
@@ -42,3 +43,4 @@ task_definition:
           valueFrom: "arn:aws:secretsmanager:eu-west-1:<ACCOUNT_ID>:<SECRET_ID>"
         - name: DATABASE_URI
           valueFrom: "arn:aws:secretsmanager:eu-west-1:<ACCOUNT_ID>:secret:<SECRET_ID>:<SECRET_FIELD>::"
+```
