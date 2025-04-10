@@ -1,4 +1,4 @@
-**This is the old format, it is still usable, but I would advice to use https://github.com/Komalis/easyecs/wiki/Configuration-with-Environment-Variables-and-Secrets-v2**
+**This is the old format, it is still usable, but I would advice to use : https://github.com/Komalis/easyecs/wiki/Configuration-with-Environment-Variables-and-Secrets-v2**
 
 ```
 metadata:
